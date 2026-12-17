@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the paper and this software."
 title: "akan-tolerance-windows: process tolerance windows from production data with additive Kolmogorov-Arnold networks"
-version: 1.0.0
+version: 1.0
 date-released: 2026-12-17
 license: MIT
 repository-code: "https://github.com/nanaboak/akan-tolerance-windows"
