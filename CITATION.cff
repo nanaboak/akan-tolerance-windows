@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and this software."
+title: "akan-tolerance-windows: process tolerance windows from production data with additive Kolmogorov-Arnold networks"
+version: 1.0.0
+date-released: 2026-12-17
+license: MIT
+repository-code: "https://github.com/nanaboak/akan-tolerance-windows"
+keywords:
+  - injection molding
+  - process tolerance window
+  - Kolmogorov-Arnold network
+  - process capability
+  - explainable artificial intelligence
+authors:
+  - family-names: Boakye
+    given-names: Prince Nana
+    affiliation: Sunway University
+  - family-names: Hafizh
+    given-names: Hadyan
+    affiliation: Sunway University
+  - family-names: Lohar
+    given-names: Pintu
+    affiliation: Sunway University
+  - family-names: Abdul Majeed
+    given-names: Anwar P.P.
+    affiliation: Sunway University
