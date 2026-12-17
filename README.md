@@ -22,7 +22,7 @@ The script learns one curve per machine signal with an additive Kolmogorov-Arnol
 Python 3.10 or newer.
 
 ```bash
-git clone https://github.com/GITHUB-USERNAME/akan-tolerance-windows.git
+git clone https://github.com/nana/akan-tolerance-windows.git
 cd akan-tolerance-windows
 pip install -r requirements.txt
 ```
@@ -83,7 +83,7 @@ The production data belong to the industrial partner and can be requested from t
 
 If you use this code, please cite the paper above and the archived version of the code:
 
-> Boakye, P.N., Hafizh, H., Lohar, P., Abdul Majeed, A.P.P. (2026). akan-tolerance-windows (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX
+> Boakye, P.N., Hafizh, H., Lohar, P., Abdul Majeed, A.P.P. (2026). akan-tolerance-windows (v1.0). Zenodo. https://doi.org/10.5281/zenodo.25336681
 
 GitHub shows the same entry under "Cite this repository", taken from `CITATION.cff`.
 
