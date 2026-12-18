@@ -13,16 +13,12 @@ One row per measured part. The column names are fixed in the script (`SHOT`, `CA
 | `BatchNumberResin` | Material lot of the polymer |
 | `Value` | Measured quality characteristic (mm for gear diameter, N for tensile force) |
 | `Act...` | Machine signals of the shot, one column each, for example |
-
-
-
 To use other characteristics, edit the `CHARACTERISTICS` dictionary in the script. The keys there must match the `characteristic` column of the specification file.
 
 ## 2. `Specification_Limits.csv`
 
 ```
 characteristic,LSL,USL
-
 ```
 
 Leave a limit empty for a one-sided specification. The values shown are the ones given in the paper.
