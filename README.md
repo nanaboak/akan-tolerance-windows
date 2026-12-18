@@ -22,7 +22,7 @@ The script learns one curve per machine signal with an additive Kolmogorov-Arnol
 Python 3.10 or newer.
 
 ```bash
-git clone https://github.com/nana/akan-tolerance-windows.git
+git clone https://github.com/nanaboak/akan-tolerance-windows.git
 cd akan-tolerance-windows
 pip install -r requirements.txt
 ```
